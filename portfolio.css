@@ -56,3 +56,13 @@ footer{padding:28px 32px;background:#101618;border-top:1px solid var(--portfolio
 
 .showcase-link{display:inline-block;margin-top:20px}
 @media(min-width:1000px){.showcase-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* Opt-in console edition (portfolio-ds.html): a tiny green handheld drawn in CSS. */
+.console-icon{position:relative;display:inline-block;flex:0 0 auto;width:16px;height:20px;border-radius:3px;background:#6fa64a;box-shadow:inset 0 -2px 0 #3d6b26;vertical-align:-5px}
+.console-icon::before,.console-icon::after{content:"";position:absolute;left:3px;width:10px;height:6px;background:#0e1824;border-radius:1px}
+.console-icon::before{top:2px}.console-icon::after{bottom:4px}
+.nav-links a.console-nav{display:inline-flex;align-items:center;gap:7px;color:#9cc97a}.nav-links a.console-nav:hover{background:#9cc97a14}
+.intro-links a.console-switch{display:inline-flex;align-items:center;gap:12px;padding:8px 14px 8px 10px;border:1px dashed #9cc97a80;border-radius:6px;color:var(--paper)}
+.console-switch .console-icon{width:24px;height:30px;transition:transform .25s}.console-switch .console-icon::before,.console-switch .console-icon::after{left:4px;width:16px;height:9px}.console-switch .console-icon::after{bottom:6px}
+.console-switch b{display:block;font-weight:600;color:#9cc97a}.console-switch small{display:block;font-size:11px;color:var(--muted)}
+.intro-links a.console-switch:hover{border-style:solid;border-color:#9cc97a;background:#9cc97a0d}.console-switch:hover .console-icon{transform:rotate(-8deg) scale(1.08)}
+@media(prefers-reduced-motion:reduce){.console-switch .console-icon{transition:none}}

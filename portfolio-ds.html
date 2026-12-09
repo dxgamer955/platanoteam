@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Eric Roquel Correa is a game developer from Puerto Rico and founder of Platano Team. Console edition portfolio.">
+  <title>Eric Roquel — Portfolio (console edition)</title><link rel="icon" href="sources/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="portfolio-ds.css?v=7">
+</head>
+<body>
+  <a class="skip" href="#bottom-screen">Skip to menu</a>
+
+  <nav class="exit" aria-label="Portfolio mode"><a href="portfolio.html">← Classic portfolio</a><span class="exit-label">Console mode</span><button type="button" class="sound-toggle" id="sound-toggle" aria-pressed="true">♪ Sound on</button></nav>
+
+  <main class="console" aria-label="Eric Roquel portfolio">
+    <!-- Upper half: detail screen -->
+    <section class="shell shell-top">
+      <div class="speaker" aria-hidden="true"></div>
+      <div class="bezel">
+        <div class="screen screen-top" id="top-screen" aria-live="polite">
+          <div class="boot" id="boot" aria-hidden="true">
+            <img src="sources/Simple-Name-SMALL-V2-2024.png" alt="">
+            <p>ERIC ROQUEL</p>
+            <span class="boot-bar"><i></i></span>
+          </div>
+          <div class="detail" id="detail"></div>
+        </div>
+      </div>
+      <div class="speaker" aria-hidden="true"></div>
+    </section>
+
+    <div class="hinge" aria-hidden="true"><span></span><span></span></div>
+
+    <!-- Lower half: menu screen + controls -->
+    <section class="shell shell-bottom">
+      <div class="controls controls-left" aria-hidden="true">
+        <div class="dpad">
+          <button tabindex="-1" data-dir="up" class="d-up"></button>
+          <button tabindex="-1" data-dir="left" class="d-left"></button>
+          <span class="d-mid"></span>
+          <button tabindex="-1" data-dir="right" class="d-right"></button>
+          <button tabindex="-1" data-dir="down" class="d-down"></button>
+        </div>
+        <button tabindex="-1" class="pill" data-key="select" id="sound-pill">SOUND</button>
+      </div>
+
+      <div class="bezel bezel-bottom">
+        <div class="screen screen-bottom" id="bottom-screen">
+          <nav class="tabs" id="tabs" role="tablist" aria-label="Categories"></nav>
+          <div class="grid" id="grid" role="listbox" aria-label="Items"></div>
+          <p class="hint"><span class="hint-keys"><span>◄ ► ▲ ▼</span> move · <span>A</span> open · <span>L/R</span> category</span><span class="hint-touch">Tap to preview · tap again to <span>open</span></span></p>
+        </div>
+      </div>
+
+      <div class="controls controls-right" aria-hidden="true">
+        <div class="abxy">
+          <button tabindex="-1" class="b-x" data-key="x">X</button>
+          <button tabindex="-1" class="b-y" data-key="y">Y</button>
+          <button tabindex="-1" class="b-a" data-key="a">A</button>
+          <button tabindex="-1" class="b-b" data-key="b">B</button>
+        </div>
+        <button tabindex="-1" class="pill" data-key="start">START</button>
+      </div>
+
+      <button class="shoulder shoulder-l" data-key="l" aria-label="Previous category">L</button>
+      <button class="shoulder shoulder-r" data-key="r" aria-label="Next category">R</button>
+      <span class="power" aria-hidden="true"></span>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <a href="portfolio.html">Classic version</a> · <a href="index.html">Platano Team</a>
+    <p>Independent games, proudly made in Puerto Rico. © 2026 Platano Team. Original console design; not affiliated with or endorsed by Nintendo.</p>
+  </footer>
+
+  <script src="portfolio-ds.js?v=6"></script>
+</body>
+</html>
